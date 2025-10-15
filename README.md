@@ -1,6 +1,6 @@
 <!-- Banner Section -->
 <p align="center">
-  <img src="https://fiverrres.cloudinary.com/images/t_main1,q_auto,f_auto,q_auto,f_auto/gigs/301046518/original/8ad74a8d1dfe7f60968b9d304a32d2d6d314e045/develop-full-mern-stack-custom-website-webapp-with-react-node-js.png" alt="Website Development Banner" width="100%"/>
+  <img src="https://www.infomazeelite.com/wp-content/uploads/2022/12/MERN-Stack-Development.png" alt="Website Development Banner" width="100%"/>
 </p>
 
 <h1 align="center">👋 Hi there, I'm <span style="color:#4CAF50;">Mitiku Kassaw</span></h1>
@@ -46,6 +46,7 @@
 </p>
 
 ---
+<!--
 ### 🛠️ Tech Stack & Tools
 
 <p align="center">
@@ -58,7 +59,7 @@
   <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=fff" />
   <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=fff" />
 </p>
-
+-->
 ---
 
 ### 🧰 Languages & Tools
